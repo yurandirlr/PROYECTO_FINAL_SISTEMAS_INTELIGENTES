@@ -1,0 +1,11 @@
+Evaluación del modelo de árbol de decisión
+Exactitud (Accuracy): 0.9950
+Precisión (Precision): 0.9950
+Sensibilidad (Recall): 0.9950
+F1-Score: 0.9950
+Matriz de confusión (por clases):
+	congestion	loss_of_connectivity	normal	packet_loss
+congestion	22	0	0	0
+loss_of_connectivity	0	35	0	0
+normal	0	0	43	1
+packet_loss	0	0	0	99
