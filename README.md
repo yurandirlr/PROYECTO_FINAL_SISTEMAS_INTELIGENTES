@@ -54,9 +54,9 @@ El Árbol de Decisión entrenado sobre el dataset sintético alcanza los siguien
 
 La matriz de confusión indica que el modelo distingue correctamente entre las clases de falla (congestión, pérdida de conectividad, normal y pérdida de paquetes) con muy pocos errores.
 
-Estos valores son coherentes con los hallazgos reportados en la literatura sobre detección de fallas en redes inalámbricas, donde algoritmos basados en árboles de decisión han demostrado alta precisión y valores de *recall* superiores al 95 %【196571046192791†L19-L40】.
+Estos valores son coherentes con los hallazgos reportados en la literatura sobre detección de fallas en redes inalámbricas, donde algoritmos basados en árboles de decisión han demostrado alta precisión y valores de *recall* superiores al 95 %.
 
 ## Referencias
 
-- Laiou, A. et al. **“Autonomous Fault Detection and Diagnosis in Wireless Sensor Networks Using Decision Trees”**, *Journal of Communications* 14(7):544–552, 2019. Los autores describen el uso de un algoritmo de Árbol de Decisión para clasificar fallas de red, logrando una precisión del 96,46 % y valores elevados de precisión y recall【196571046192791†L19-L40】.
-- Google Developers. **“Classification: Accuracy, recall, precision, and related metrics.”** Documentación que define formalmente las métricas de evaluación utilizadas en este proyecto, incluyendo precisión, *recall* y F1‑Score【226055426720870†L369-L445】.
+- Laiou, A. et al. **“Autonomous Fault Detection and Diagnosis in Wireless Sensor Networks Using Decision Trees”**, *Journal of Communications* 14(7):544–552, 2019. Los autores describen el uso de un algoritmo de Árbol de Decisión para clasificar fallas de red, logrando una precisión del 96,46 % y valores elevados de precisión y recall.
+- Google Developers. **“Classification: Accuracy, recall, precision, and related metrics.”** Documentación que define formalmente las métricas de evaluación utilizadas en este proyecto, incluyendo precisión, *recall* y F1‑Score.
